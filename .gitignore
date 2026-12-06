@@ -1,0 +1,5 @@
+.hedge/
+node_modules/
+.DS_Store
+site/
+brag-output/

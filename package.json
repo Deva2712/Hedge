@@ -1,0 +1,11 @@
+{
+  "name": "hedge-pq",
+  "version": "0.1.0",
+  "description": "Audit how exposed your cryptography is to a quantum computer, and rehearse swapping an algorithm out.",
+  "type": "module",
+  "bin": { "hedge-pq": "src/cli.js", "hedge": "src/cli.js" },
+  "files": ["src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=24.7" },
+  "license": "MIT"
+}
